@@ -1,0 +1,12 @@
+com/example/mappingdemo/mapper/ManualUserMapper.class
+com/example/mappingdemo/controller/UserController.class
+com/example/mappingdemo/MappingDemoApplication.class
+com/example/mappingdemo/dto/UserDto.class
+com/example/mappingdemo/config/ModelMapperConfig.class
+com/example/mappingdemo/dto/CreateUserRequest.class
+com/example/mappingdemo/mapper/MapStructUserMapperImpl.class
+com/example/mappingdemo/mapper/MapStructUserMapper.class
+com/example/mappingdemo/repository/UserRepository.class
+com/example/mappingdemo/entity/User.class
+com/example/mappingdemo/service/UserService.class
+com/example/mappingdemo/mapper/ModelMapperUserMapper.class

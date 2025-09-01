@@ -1,0 +1,11 @@
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/entity/User.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/repository/UserRepository.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/controller/UserController.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/dto/UserDto.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/mapper/ModelMapperUserMapper.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/mapper/MapStructUserMapper.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/service/UserService.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/config/ModelMapperConfig.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/mapper/ManualUserMapper.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/MappingDemoApplication.java
+/Users/oshadhisamarasinghe/Downloads/Workflex/mapping-demo/src/main/java/com/example/mappingdemo/dto/CreateUserRequest.java
