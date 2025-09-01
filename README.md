@@ -9,13 +9,7 @@ This project shows three different mapping approaches in Spring Boot:
 2. **ModelMapper** - Reflection-based mapping
 3. **Manual Mapping** - Custom implementation
 
-## 🚀 Features
 
-- **Simple User Entity** - Basic user with name, email, age, and active status
-- **Three Mapping Techniques** - Compare different approaches
-- **Validation** - Bean Validation with custom error messages
-- **REST API** - Complete CRUD operations for each mapper
-- **H2 Database** - In-memory database for easy testing
 
 ## 📋 Prerequisites
 
@@ -34,23 +28,7 @@ This project shows three different mapping approaches in Spring Boot:
 - **H2 Database**
 
 
-
 ## 🚀 Getting Started
-
-### 1. Run the Application
-
-```bash
-cd blog-mapping-demo
-./mvnw spring-boot:run
-```
-
-### 2. Access the Application
-
-- **Application**: http://localhost:8080
-- **H2 Console**: http://localhost:8080/h2-console
-  - JDBC URL: `jdbc:h2:mem:blogdb`
-  - Username: `sa`
-  - Password: `password`
 
 ## 📚 API Endpoints
 
@@ -69,8 +47,6 @@ POST /api/users/mapstruct
 # Get all users
 GET /api/users/mapstruct
 
-# Update user
-PUT /api/users/mapstruct/{id}
 ```
 
 ### ModelMapper Mapping
