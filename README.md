@@ -28,8 +28,6 @@ This project shows three different mapping approaches in Spring Boot:
 - **H2 Database**
 
 
-## 🚀 Getting Started
-
 ## 📚 API Endpoints
 
 ### MapStruct Mapping
